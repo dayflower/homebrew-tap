@@ -1,8 +1,8 @@
 cask "popmark" do
-  version "1.5.0"
-  sha256 "a4d84cd65744b0e8bd1da477c43aa9fa4dd1b0da05b0c93cb217cf3f301c35fd"
+  version "1.6.0"
+  sha256 "4b79a00549c3c46224fd7866daeecc609556e642af864a1abc765db12959b390"
 
-  url "https://github.com/dayflower/popmark/releases/download/v1.5.0/popmark-1.5.0-macos.zip"
+  url "https://github.com/dayflower/popmark/releases/download/v1.6.0/popmark-1.6.0-macos.zip"
   name "Popmark"
   desc "Markdown scratch-pad with global hotkey"
   homepage "https://github.com/dayflower/popmark"
