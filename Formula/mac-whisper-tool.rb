@@ -5,21 +5,21 @@
 class MacWhisperTool < Formula
   desc "CLI tool to manage MacWhisper meeting transcriptions (search, list, export, MCP server)"
   homepage "https://github.com/dayflower/mac-whisper-tool"
-  version "0.6.4"
+  version "0.6.5"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/dayflower/mac-whisper-tool/releases/download/v0.6.4/mac-whisper-tool_0.6.4_darwin_x86_64.tar.gz"
-    sha256 "ac2ec6545f405bbb9a632c44026a8aac9d41629939210c26f9034cc1e1e80996"
+    url "https://github.com/dayflower/mac-whisper-tool/releases/download/v0.6.5/mac-whisper-tool_0.6.5_darwin_x86_64.tar.gz"
+    sha256 "4a44e1c3d1fde6dc8af3cea6aeb4745d6a6daad71cf64d17241568ee627d3a2f"
 
     define_method(:install) do
       bin.install "mac-whisper-tool"
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/dayflower/mac-whisper-tool/releases/download/v0.6.4/mac-whisper-tool_0.6.4_darwin_arm64.tar.gz"
-    sha256 "be81faf88828f257b68212d7221050f19d6f8128718a826c622d66429a5a69ee"
+    url "https://github.com/dayflower/mac-whisper-tool/releases/download/v0.6.5/mac-whisper-tool_0.6.5_darwin_arm64.tar.gz"
+    sha256 "bf25ab9819d459ceb6d6573ba6db9e45b4c083961e5b50e44b4aace04bb76144"
 
     define_method(:install) do
       bin.install "mac-whisper-tool"
