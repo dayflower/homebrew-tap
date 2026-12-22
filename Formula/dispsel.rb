@@ -1,9 +1,9 @@
 class Dispsel < Formula
   desc "CLI tool for switching monitor input sources via DDC/CI"
   homepage "https://github.com/dayflower/dispsel"
-  version "0.2.1"
-  url "https://github.com/dayflower/dispsel/releases/download/v0.2.1/dispsel-0.2.1-arm64-apple-darwin.tar.gz"
-  sha256 "7d1d68e195c3d88a1075e868335eeb90a40fc3bad8f3612b55297aaac4b64a1c"
+  version "0.2.2"
+  url "https://github.com/dayflower/dispsel/releases/download/v0.2.2/dispsel-0.2.2-arm64-apple-darwin.tar.gz"
+  sha256 "3656f59c8a4e534feb5740ccff8357798a9c699aca3489819f0b413da0d2515c"
   license "MIT"
 
   depends_on arch: :arm64
