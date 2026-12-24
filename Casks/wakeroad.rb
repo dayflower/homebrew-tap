@@ -1,9 +1,8 @@
 cask "wakeroad" do
-  version "0.3.1"
-  sha256 "23a5e4f87c19f7c9857700c8831a184aa3442cd1cad06d4db25eaeee2f6c61ba"
+  version "0.3.2"
+  sha256 "baf8a6d4712984a9ad511d7c09a9c4b9bf248b9e58cdb03f94f7bec1174080cc"
 
-  url "https://github.com/dayflower/wakeroad/releases/download/v0.3.1/WakeRoad-0.3.1.zip",
-      verified: "github.com/dayflower/wakeroad/"
+  url "https://github.com/dayflower/wakeroad/releases/download/v0.3.2/WakeRoad-0.3.2.zip"
   name "WakeRoad"
   desc "Menu bar app that keeps a Mac awake while AI coding agents are working"
   homepage "https://github.com/dayflower/wakeroad"
