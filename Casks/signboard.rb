@@ -1,9 +1,8 @@
 cask "signboard" do
-  version "0.4.0"
-  sha256 "101c6b68b680a1cddc1b40245f6fe36d26218719b49c5f0c8279a4d96003df76"
+  version "0.4.1"
+  sha256 "62c4e7990a19e0303e73f751fc75a171c438d61bf73281855b7b3f79a4f7646f"
 
-  url "https://github.com/dayflower/Signboard/releases/download/v0.4.0/SignboardApp-0.4.0.zip",
-      verified: "github.com/dayflower/Signboard/"
+  url "https://github.com/dayflower/Signboard/releases/download/v0.4.1/SignboardApp-0.4.1.zip"
   name "Signboard"
   desc "Floating desktop text panels with menu bar control and CLI automation"
   homepage "https://github.com/dayflower/Signboard"
